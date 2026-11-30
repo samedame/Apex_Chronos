@@ -53,5 +53,11 @@
   ],
   "posted": false,
   "t": "2026-11-30T10:00:06-05:00"
+ },
+ "2026-11-30|EXIT|MSFT|Phase2_MiddayPin_CreditSpread|225": {
+  "late_s": 0.0,
+  "pos": null,
+  "posted": true,
+  "t": "2026-11-30T13:16:06-05:00"
  }
 }
