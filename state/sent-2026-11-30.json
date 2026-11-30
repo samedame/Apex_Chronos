@@ -20,5 +20,16 @@
   ],
   "posted": false,
   "t": "2026-11-30T09:53:13-05:00"
+ },
+ "2026-11-30|ENTRY|SPY|Phase1A_GapTrap_Single0DTE|29": {
+  "late_s": 6.4,
+  "muted": true,
+  "pos": [
+   "SPY",
+   "Phase1A_GapTrap_Single0DTE",
+   29
+  ],
+  "posted": false,
+  "t": "2026-11-30T10:00:06-05:00"
  }
 }
