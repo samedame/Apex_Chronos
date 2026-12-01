@@ -14,3 +14,5 @@ date,ticker,m_entry,m_exit_model,roi_model,exit_model,listed_same_day,listing_so
 2026-11-25,AMZN,83,163,0.175126,time_stop,1,Nasdaq options directory,0.9824,0.2566,14,0.3079,0.196007,time_stop,163
 2026-11-25,TSLA,169,249,-0.064421,time_stop,1,Nasdaq options directory,1.3785,0.3158,14,0.3789,-0.204056,stop_loss,212
 2026-11-30,MSFT,145,225,0.039842,time_stop,1,static schedule (no catalog snapshot),0.5553,0.3067,14,0.3681,0.032387,time_stop,225
+2026-12-01,AMZN,89,169,0.084337,time_stop,0,Nasdaq options directory,0.5655,0.2555,14,0.3066,0.117105,time_stop,169
+2026-12-01,MSFT,113,193,-0.039333,time_stop,0,Nasdaq options directory,0.4906,0.3007,14,0.3608,-0.222371,stop_loss,170
