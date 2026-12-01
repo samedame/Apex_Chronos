@@ -20,5 +20,16 @@
   ],
   "posted": false,
   "t": "2026-12-01T09:37:06-05:00"
+ },
+ "2026-12-01|ENTRY|QQQ|Phase1A_GapTrap_Single0DTE|7": {
+  "late_s": 6.4,
+  "muted": true,
+  "pos": [
+   "QQQ",
+   "Phase1A_GapTrap_Single0DTE",
+   7
+  ],
+  "posted": false,
+  "t": "2026-12-01T09:38:06-05:00"
  }
 }
