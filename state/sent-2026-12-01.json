@@ -53,5 +53,11 @@
   ],
   "posted": true,
   "t": "2026-12-01T11:01:06-05:00"
+ },
+ "2026-12-01|EXIT|QQQ|Phase2_MiddayPin_CreditSpread|170": {
+  "late_s": 0.0,
+  "pos": null,
+  "posted": true,
+  "t": "2026-12-01T12:21:06-05:00"
  }
 }
