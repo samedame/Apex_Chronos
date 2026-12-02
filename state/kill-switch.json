@@ -1,10 +1,10 @@
 {
- "drawdown": 0.064685,
- "equity": 0.951719,
- "last_session": "2026-12-01",
- "last_session_return": 0.0045,
+ "drawdown": 0.059676,
+ "equity": 0.956816,
+ "last_session": "2026-12-02",
+ "last_session_return": 0.005355,
  "reasons": [],
- "sessions": 10,
+ "sessions": 11,
  "slot_fraction": 0.1,
  "start": "2026-11-16",
  "tripped": false
