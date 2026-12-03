@@ -374,20 +374,20 @@
   "date": "2026-12-03",
   "eligible_session": false,
   "first_observed_at": "2026-12-03T15:56:11.349135+00:00",
-  "last_observed_at": "2026-12-03T17:26:11.234101+00:00",
+  "last_observed_at": "2026-12-03T18:56:46.045004+00:00",
   "live_alerts_changed": false,
   "parent": null,
   "quality": {
     "after_trial_start": true,
-    "covered_bar_count": 175,
+    "covered_bar_count": 265,
     "error_polls": 0,
     "full_collection_window": false,
     "holding_quote_gaps": false,
-    "max_poll_gap_seconds": 6.382271,
-    "quote_records": 25536,
+    "max_poll_gap_seconds": 38.166304,
+    "quote_records": 50952,
     "quote_rejections": {
-      "stale_quote": 156,
-      "unverified_size_units": 25380
+      "stale_quote": 415,
+      "unverified_size_units": 50537
     },
     "unresolved_positions": false,
     "verified_quote_poll_fraction": 0.0
