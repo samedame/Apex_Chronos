@@ -1,4 +1,15 @@
 {
+ "2026-12-03|ENTRY|NVDA|Phase1A_GapTrap_Single0DTE|8": {
+  "late_s": 12.6,
+  "muted": true,
+  "pos": [
+   "NVDA",
+   "Phase1A_GapTrap_Single0DTE",
+   8
+  ],
+  "posted": false,
+  "t": "2026-12-03T09:39:12-05:00"
+ },
  "2026-12-03|ENTRY|SPY|Phase1A_GapTrap_Single0DTE|7": {
   "late_s": 6.3,
   "muted": true,
