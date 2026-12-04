@@ -1,4 +1,14 @@
 {
+ "2026-12-04|ENTRY|AAPL|Phase2_MiddayPin_CreditSpread|96": {
+  "late_s": 13423.2,
+  "pos": [
+   "AAPL",
+   "Phase2_MiddayPin_CreditSpread",
+   96
+  ],
+  "posted": false,
+  "t": "2026-12-04T14:50:43-05:00"
+ },
  "2026-12-04|ENTRY|MSFT|Phase2_MiddayPin_CreditSpread|83": {
   "conf": 49,
   "late_s": 6.2,
