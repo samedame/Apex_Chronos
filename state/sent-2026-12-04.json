@@ -9,5 +9,16 @@
   ],
   "posted": true,
   "t": "2026-12-04T10:54:06-05:00"
+ },
+ "2026-12-04|ENTRY|MSTR|Phase2_MiddayPin_CreditSpread|138": {
+  "conf": 49,
+  "late_s": 12.5,
+  "pos": [
+   "MSTR",
+   "Phase2_MiddayPin_CreditSpread",
+   138
+  ],
+  "posted": true,
+  "t": "2026-12-04T11:49:12-05:00"
  }
 }
