@@ -31,5 +31,16 @@
   ],
   "posted": false,
   "t": "2026-12-07T10:15:06-05:00"
+ },
+ "2026-12-07|ENTRY|NVDA|Phase2_MiddayPin_CreditSpread|111": {
+  "conf": 49,
+  "late_s": 12.9,
+  "pos": [
+   "NVDA",
+   "Phase2_MiddayPin_CreditSpread",
+   111
+  ],
+  "posted": true,
+  "t": "2026-12-07T11:22:13-05:00"
  }
 }
