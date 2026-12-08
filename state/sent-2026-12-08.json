@@ -1,4 +1,15 @@
 {
+ "2026-12-08|ENTRY|MSFT|Phase1C_BullTrap_PutDebitSpread|26": {
+  "late_s": 12.4,
+  "muted": true,
+  "pos": [
+   "MSFT",
+   "Phase1C_BullTrap_PutDebitSpread",
+   26
+  ],
+  "posted": false,
+  "t": "2026-12-08T09:57:12-05:00"
+ },
  "2026-12-08|ENTRY|TSLA|Phase1C_BullTrap_PutDebitSpread|19": {
   "late_s": 12.5,
   "muted": true,
