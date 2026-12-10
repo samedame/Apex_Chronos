@@ -43,6 +43,17 @@
   "posted": false,
   "t": "2026-12-10T09:37:06-05:00"
  },
+ "2026-12-10|ENTRY|SPY|Phase3_AfternoonVanna_CallSpread|216": {
+  "late_s": 6.4,
+  "muted": true,
+  "pos": [
+   "SPY",
+   "Phase3_AfternoonVanna_CallSpread",
+   216
+  ],
+  "posted": false,
+  "t": "2026-12-10T13:07:06-05:00"
+ },
  "2026-12-10|EXIT|IWM|Phase2_MiddayPin_CreditSpread|204": {
   "late_s": 0.0,
   "pos": null,
