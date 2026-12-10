@@ -23,3 +23,5 @@ date,ticker,m_entry,m_exit_model,roi_model,exit_model,listed_same_day,listing_so
 2026-12-04,AAPL,96,176,0.105176,time_stop,1,static schedule (no catalog snapshot),0.2602,0.1656,14,0.1987,0.102577,time_stop,176
 2026-12-07,NVDA,111,191,0.054769,time_stop,1,static schedule (no catalog snapshot),1.8605,0.4416,14,0.53,0.130699,time_stop,191
 2026-12-07,COIN,114,194,-0.029082,time_stop,0,static schedule (no catalog snapshot),1.0024,0.4653,14,0.5584,-0.072754,time_stop,194
+2026-12-10,MSTR,104,184,0.004265,time_stop,0,Nasdaq options directory,1.6314,0.6276,14,0.7532,-0.025754,time_stop,184
+2026-12-10,QQQ,104,184,-0.093711,time_stop,1,Nasdaq options directory,0.2771,0.2311,14,0.2774,-0.093704,time_stop,184
