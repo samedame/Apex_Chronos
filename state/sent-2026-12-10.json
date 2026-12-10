@@ -32,6 +32,27 @@
   "posted": false,
   "t": "2026-12-10T09:51:06-05:00"
  },
+ "2026-12-10|ENTRY|MSTR|Phase2_MiddayPin_CreditSpread|104": {
+  "late_s": 12936.0,
+  "pos": [
+   "MSTR",
+   "Phase2_MiddayPin_CreditSpread",
+   104
+  ],
+  "posted": false,
+  "t": "2026-12-10T14:50:36-05:00",
+  "unlisted": true
+ },
+ "2026-12-10|ENTRY|QQQ|Phase2_MiddayPin_CreditSpread|104": {
+  "late_s": 12936.0,
+  "pos": [
+   "QQQ",
+   "Phase2_MiddayPin_CreditSpread",
+   104
+  ],
+  "posted": false,
+  "t": "2026-12-10T14:50:36-05:00"
+ },
  "2026-12-10|ENTRY|SPY|Phase1A_GapTrap_Single0DTE|6": {
   "late_s": 6.3,
   "muted": true,
