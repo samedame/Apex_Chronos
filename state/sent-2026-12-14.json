@@ -1,4 +1,15 @@
 {
+ "2026-12-14|ENTRY|AAPL|Phase1C_BullTrap_PutDebitSpread|28": {
+  "late_s": 6.2,
+  "muted": true,
+  "pos": [
+   "AAPL",
+   "Phase1C_BullTrap_PutDebitSpread",
+   28
+  ],
+  "posted": false,
+  "t": "2026-12-14T09:59:06-05:00"
+ },
  "2026-12-14|ENTRY|META|Phase1C_BullTrap_PutDebitSpread|23": {
   "late_s": 6.2,
   "muted": true,
