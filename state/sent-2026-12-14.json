@@ -20,5 +20,16 @@
   ],
   "posted": false,
   "t": "2026-12-14T09:54:06-05:00"
+ },
+ "2026-12-14|ENTRY|META|Phase2_MiddayPin_CreditSpread|110": {
+  "conf": 49,
+  "late_s": 12.3,
+  "pos": [
+   "META",
+   "Phase2_MiddayPin_CreditSpread",
+   110
+  ],
+  "posted": true,
+  "t": "2026-12-14T11:21:12-05:00"
  }
 }
