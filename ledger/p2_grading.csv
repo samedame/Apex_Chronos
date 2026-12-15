@@ -28,3 +28,5 @@ date,ticker,m_entry,m_exit_model,roi_model,exit_model,listed_same_day,listing_so
 2026-12-11,QQQ,94,121,-0.225744,stop_loss,1,static schedule (no catalog snapshot),0.2834,0.2309,14,0.2771,-0.227547,stop_loss,121
 2026-12-14,MSFT,85,165,-0.078374,time_stop,1,static schedule (no catalog snapshot),0.47,0.2121,14,0.2545,-0.201321,stop_loss,136
 2026-12-14,META,110,166,-0.205867,stop_loss,1,static schedule (no catalog snapshot),0.7011,0.269,14,0.3228,-0.201351,stop_loss,134
+2026-12-15,AAPL,85,165,0.055825,time_stop,0,Nasdaq options directory,0.3199,0.1515,14,0.1817,0.061984,time_stop,165
+2026-12-15,TSLA,101,181,0.022194,time_stop,0,Nasdaq options directory,1.1542,0.2861,14,0.3433,-0.002434,time_stop,181
