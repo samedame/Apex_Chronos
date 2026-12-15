@@ -9,5 +9,27 @@
   ],
   "posted": false,
   "t": "2026-12-15T09:36:12-05:00"
+ },
+ "2026-12-15|ENTRY|QQQ|Phase1A_GapTrap_Single0DTE|8": {
+  "late_s": 6.3,
+  "muted": true,
+  "pos": [
+   "QQQ",
+   "Phase1A_GapTrap_Single0DTE",
+   8
+  ],
+  "posted": false,
+  "t": "2026-12-15T09:39:06-05:00"
+ },
+ "2026-12-15|ENTRY|SPY|Phase1A_GapTrap_Single0DTE|8": {
+  "late_s": 6.3,
+  "muted": true,
+  "pos": [
+   "SPY",
+   "Phase1A_GapTrap_Single0DTE",
+   8
+  ],
+  "posted": false,
+  "t": "2026-12-15T09:39:06-05:00"
  }
 }
