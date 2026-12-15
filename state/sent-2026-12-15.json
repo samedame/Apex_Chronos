@@ -1,4 +1,15 @@
 {
+ "2026-12-15|ENTRY|AAPL|Phase2_MiddayPin_CreditSpread|85": {
+  "late_s": 12.5,
+  "pos": [
+   "AAPL",
+   "Phase2_MiddayPin_CreditSpread",
+   85
+  ],
+  "posted": false,
+  "t": "2026-12-15T10:56:13-05:00",
+  "unlisted": true
+ },
  "2026-12-15|ENTRY|META|Phase1A_GapTrap_Single0DTE|5": {
   "late_s": 12.6,
   "muted": true,
