@@ -10,6 +10,17 @@
   "posted": false,
   "t": "2026-12-15T09:36:12-05:00"
  },
+ "2026-12-15|ENTRY|MSFT|Phase1A_GapTrap_Single0DTE|30": {
+  "late_s": 6.2,
+  "muted": true,
+  "pos": [
+   "MSFT",
+   "Phase1A_GapTrap_Single0DTE",
+   30
+  ],
+  "posted": false,
+  "t": "2026-12-15T10:01:06-05:00"
+ },
  "2026-12-15|ENTRY|QQQ|Phase1A_GapTrap_Single0DTE|8": {
   "late_s": 6.3,
   "muted": true,
