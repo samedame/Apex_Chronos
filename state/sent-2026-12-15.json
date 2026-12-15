@@ -54,6 +54,17 @@
   "posted": false,
   "t": "2026-12-15T09:39:06-05:00"
  },
+ "2026-12-15|ENTRY|SPY|Phase1A_GapTrap_Single0DTE|9": {
+  "late_s": 18632.4,
+  "muted": true,
+  "pos": [
+   "SPY",
+   "Phase1A_GapTrap_Single0DTE",
+   9
+  ],
+  "posted": false,
+  "t": "2026-12-15T14:50:32-05:00"
+ },
  "2026-12-15|ENTRY|TSLA|Phase2_MiddayPin_CreditSpread|101": {
   "late_s": 12.4,
   "pos": [
