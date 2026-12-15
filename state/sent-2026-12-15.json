@@ -53,5 +53,16 @@
   ],
   "posted": false,
   "t": "2026-12-15T09:39:06-05:00"
+ },
+ "2026-12-15|ENTRY|TSLA|Phase2_MiddayPin_CreditSpread|101": {
+  "late_s": 12.4,
+  "pos": [
+   "TSLA",
+   "Phase2_MiddayPin_CreditSpread",
+   101
+  ],
+  "posted": false,
+  "t": "2026-12-15T11:12:12-05:00",
+  "unlisted": true
  }
 }
