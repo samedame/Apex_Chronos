@@ -1,4 +1,15 @@
 {
+ "2026-12-17|ENTRY|AMD|Phase1B_ConfirmedGap_DebitSpread|19": {
+  "late_s": 18074.3,
+  "muted": true,
+  "pos": [
+   "AMD",
+   "Phase1B_ConfirmedGap_DebitSpread",
+   19
+  ],
+  "posted": false,
+  "t": "2026-12-17T14:51:14-05:00"
+ },
  "2026-12-17|ENTRY|AMD|Phase1C_BullTrap_PutDebitSpread|30": {
   "late_s": 12.6,
   "muted": true,
@@ -9,6 +20,17 @@
   ],
   "posted": false,
   "t": "2026-12-17T10:01:12-05:00"
+ },
+ "2026-12-17|ENTRY|AMD|Phase2_MiddayPin_CreditSpread|86": {
+  "late_s": 14054.3,
+  "pos": [
+   "AMD",
+   "Phase2_MiddayPin_CreditSpread",
+   86
+  ],
+  "posted": false,
+  "t": "2026-12-17T14:51:15-05:00",
+  "unlisted": true
  },
  "2026-12-17|ENTRY|COIN|Phase1A_GapTrap_Single0DTE|5": {
   "late_s": 12.5,
