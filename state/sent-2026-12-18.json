@@ -10,6 +10,17 @@
   "posted": false,
   "t": "2026-12-18T09:42:06-05:00"
  },
+ "2026-12-18|ENTRY|META|Phase1C_BullTrap_PutDebitSpread|24": {
+  "late_s": 6.3,
+  "muted": true,
+  "pos": [
+   "META",
+   "Phase1C_BullTrap_PutDebitSpread",
+   24
+  ],
+  "posted": false,
+  "t": "2026-12-18T09:55:06-05:00"
+ },
  "2026-12-18|ENTRY|MSTR|Phase1A_GapTrap_Single0DTE|14": {
   "late_s": 6.3,
   "muted": true,
@@ -20,5 +31,16 @@
   ],
   "posted": false,
   "t": "2026-12-18T09:45:06-05:00"
+ },
+ "2026-12-18|ENTRY|QQQ|Phase1C_BullTrap_PutDebitSpread|24": {
+  "late_s": 6.3,
+  "muted": true,
+  "pos": [
+   "QQQ",
+   "Phase1C_BullTrap_PutDebitSpread",
+   24
+  ],
+  "posted": false,
+  "t": "2026-12-18T09:55:06-05:00"
  }
 }
