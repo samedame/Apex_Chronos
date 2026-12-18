@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-18",
+ "live_entries": 6,
+ "final_entries": 6,
+ "matched": 5,
+ "missed_by_live": [
+  [
+   "IWM",
+   "Phase1C_BullTrap_PutDebitSpread",
+   "28"
+  ]
+ ],
+ "phantom_in_live": [
+  [
+   "QQQ",
+   "Phase1C_BullTrap_PutDebitSpread",
+   "24"
+  ]
+ ],
+ "excluded": {},
+ "summary_posted": true
+}
