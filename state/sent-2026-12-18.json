@@ -1,4 +1,15 @@
 {
+ "2026-12-18|ENTRY|AMZN|Phase2_MiddayPin_CreditSpread|94": {
+  "conf": 49,
+  "late_s": 12.5,
+  "pos": [
+   "AMZN",
+   "Phase2_MiddayPin_CreditSpread",
+   94
+  ],
+  "posted": true,
+  "t": "2026-12-18T11:05:13-05:00"
+ },
  "2026-12-18|ENTRY|COIN|Phase1A_GapTrap_Single0DTE|11": {
   "late_s": 6.2,
   "muted": true,
