@@ -10,6 +10,17 @@
   "posted": false,
   "t": "2026-12-18T09:42:06-05:00"
  },
+ "2026-12-18|ENTRY|IWM|Phase2_MiddayPin_CreditSpread|82": {
+  "conf": 49,
+  "late_s": 12.5,
+  "pos": [
+   "IWM",
+   "Phase2_MiddayPin_CreditSpread",
+   82
+  ],
+  "posted": true,
+  "t": "2026-12-18T10:53:12-05:00"
+ },
  "2026-12-18|ENTRY|META|Phase1C_BullTrap_PutDebitSpread|24": {
   "late_s": 6.3,
   "muted": true,
