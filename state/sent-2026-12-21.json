@@ -1,4 +1,15 @@
 {
+ "2026-12-21|ENTRY|IWM|Phase1A_GapTrap_Single0DTE|14": {
+  "late_s": 6.2,
+  "muted": true,
+  "pos": [
+   "IWM",
+   "Phase1A_GapTrap_Single0DTE",
+   14
+  ],
+  "posted": false,
+  "t": "2026-12-21T09:45:06-05:00"
+ },
  "2026-12-21|ENTRY|SPY|Phase1A_GapTrap_Single0DTE|9": {
   "late_s": 6.2,
   "muted": true,
