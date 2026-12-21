@@ -32,6 +32,17 @@
   "posted": false,
   "t": "2026-12-21T09:40:06-05:00"
  },
+ "2026-12-21|ENTRY|SPY|Phase2_MiddayPin_CreditSpread|89": {
+  "conf": 49,
+  "late_s": 6.2,
+  "pos": [
+   "SPY",
+   "Phase2_MiddayPin_CreditSpread",
+   89
+  ],
+  "posted": true,
+  "t": "2026-12-21T11:00:07-05:00"
+ },
  "2026-12-21|ENTRY|TSLA|Phase1A_GapTrap_Single0DTE|12": {
   "late_s": 6.2,
   "muted": true,
