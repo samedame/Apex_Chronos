@@ -21,6 +21,17 @@
   "posted": false,
   "t": "2026-12-21T09:45:06-05:00"
  },
+ "2026-12-21|ENTRY|MSFT|Phase1A_GapTrap_Single0DTE|16": {
+  "late_s": 18292.6,
+  "muted": true,
+  "pos": [
+   "MSFT",
+   "Phase1A_GapTrap_Single0DTE",
+   16
+  ],
+  "posted": false,
+  "t": "2026-12-21T14:51:52-05:00"
+ },
  "2026-12-21|ENTRY|MSFT|Phase2_MiddayPin_CreditSpread|98": {
   "conf": 49,
   "late_s": 6.2,
