@@ -1,0 +1,35 @@
+{
+ "2026-12-23|ENTRY|AMD|Phase1A_GapTrap_Single0DTE|5": {
+  "late_s": 12.5,
+  "muted": true,
+  "pos": [
+   "AMD",
+   "Phase1A_GapTrap_Single0DTE",
+   5
+  ],
+  "posted": false,
+  "t": "2026-12-23T09:36:12-05:00"
+ },
+ "2026-12-23|ENTRY|META|Phase1A_GapTrap_Single0DTE|5": {
+  "late_s": 12.5,
+  "muted": true,
+  "pos": [
+   "META",
+   "Phase1A_GapTrap_Single0DTE",
+   5
+  ],
+  "posted": false,
+  "t": "2026-12-23T09:36:12-05:00"
+ },
+ "2026-12-23|ENTRY|NVDA|Phase1A_GapTrap_Single0DTE|5": {
+  "late_s": 12.5,
+  "muted": true,
+  "pos": [
+   "NVDA",
+   "Phase1A_GapTrap_Single0DTE",
+   5
+  ],
+  "posted": false,
+  "t": "2026-12-23T09:36:12-05:00"
+ }
+}
