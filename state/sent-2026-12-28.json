@@ -9,5 +9,16 @@
   ],
   "posted": false,
   "t": "2026-12-28T09:48:12-05:00"
+ },
+ "2026-12-28|ENTRY|META|Phase1A_GapTrap_Single0DTE|27": {
+  "late_s": 12.5,
+  "muted": true,
+  "pos": [
+   "META",
+   "Phase1A_GapTrap_Single0DTE",
+   27
+  ],
+  "posted": false,
+  "t": "2026-12-28T09:58:12-05:00"
  }
 }
