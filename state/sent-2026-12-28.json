@@ -31,5 +31,16 @@
   ],
   "posted": false,
   "t": "2026-12-28T10:02:12-05:00"
+ },
+ "2026-12-28|ENTRY|QQQ|Phase1C_BullTrap_PutDebitSpread|47": {
+  "late_s": 12.5,
+  "muted": true,
+  "pos": [
+   "QQQ",
+   "Phase1C_BullTrap_PutDebitSpread",
+   47
+  ],
+  "posted": false,
+  "t": "2026-12-28T10:18:12-05:00"
  }
 }
