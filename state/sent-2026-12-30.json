@@ -42,5 +42,11 @@
   ],
   "posted": false,
   "t": "2026-12-30T09:42:06-05:00"
+ },
+ "2026-12-30|EXIT|AMD|Phase2_MiddayPin_CreditSpread|187": {
+  "late_s": 0.0,
+  "pos": null,
+  "posted": true,
+  "t": "2026-12-30T12:38:13-05:00"
  }
 }
