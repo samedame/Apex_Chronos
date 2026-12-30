@@ -20,5 +20,16 @@
   ],
   "posted": false,
   "t": "2026-12-30T09:40:06-05:00"
+ },
+ "2026-12-30|ENTRY|TSLA|Phase1A_GapTrap_Single0DTE|11": {
+  "late_s": 6.4,
+  "muted": true,
+  "pos": [
+   "TSLA",
+   "Phase1A_GapTrap_Single0DTE",
+   11
+  ],
+  "posted": false,
+  "t": "2026-12-30T09:42:06-05:00"
  }
 }
