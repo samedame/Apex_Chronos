@@ -21,6 +21,17 @@
   "posted": true,
   "t": "2026-12-30T11:18:26-05:00"
  },
+ "2026-12-30|ENTRY|IWM|Phase3_AfternoonVanna_CallSpread|210": {
+  "late_s": 12.8,
+  "muted": true,
+  "pos": [
+   "IWM",
+   "Phase3_AfternoonVanna_CallSpread",
+   210
+  ],
+  "posted": false,
+  "t": "2026-12-30T13:01:12-05:00"
+ },
  "2026-12-30|ENTRY|MSTR|Phase1A_GapTrap_Single0DTE|9": {
   "late_s": 6.5,
   "muted": true,
