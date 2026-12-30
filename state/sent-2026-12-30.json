@@ -10,6 +10,17 @@
   "posted": false,
   "t": "2026-12-30T09:38:06-05:00"
  },
+ "2026-12-30|ENTRY|AMD|Phase2_MiddayPin_CreditSpread|107": {
+  "conf": 49,
+  "late_s": 25.6,
+  "pos": [
+   "AMD",
+   "Phase2_MiddayPin_CreditSpread",
+   107
+  ],
+  "posted": true,
+  "t": "2026-12-30T11:18:26-05:00"
+ },
  "2026-12-30|ENTRY|MSTR|Phase1A_GapTrap_Single0DTE|9": {
   "late_s": 6.5,
   "muted": true,
