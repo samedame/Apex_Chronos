@@ -1,0 +1,13 @@
+{
+ "2026-12-31|ENTRY|COIN|Phase2_MiddayPin_CreditSpread|93": {
+  "conf": 49,
+  "late_s": 6.4,
+  "pos": [
+   "COIN",
+   "Phase2_MiddayPin_CreditSpread",
+   93
+  ],
+  "posted": true,
+  "t": "2026-12-31T11:04:06-05:00"
+ }
+}
