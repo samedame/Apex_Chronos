@@ -55,7 +55,8 @@ def _norm_quote(sym: str, q: Dict, now_epoch: float) -> Dict:
     return {'sym': sym, 'b': _f(q.get('bid')), 'a': _f(q.get('ask')), 'bs': _i(q.get('bidsize')), 'as': _i(q.get('asksize')),
             'last': _f(q.get('last')), 'bd': _i(q.get('bid_date')), 'ad': _i(q.get('ask_date')), 'age_s': age,
             'iv': _f(g.get('mid_iv')), 'd': _f(g.get('delta')), 'g': _f(g.get('gamma')), 'vg': _f(g.get('vega')),
-            'v': _i(q.get('volume')), 'oi': _i(q.get('open_interest')), 'size_unit': SIZE_UNIT}
+            'v': _i(q.get('volume')), 'oi': _i(q.get('open_interest')), 'size_unit': SIZE_UNIT,
+            'src': q.get('source') or 'tradier'}     # 'alpaca-indicative' when tradier.py fell back to Alpaca (2026-12-09)
 
 
 def _f(x):
